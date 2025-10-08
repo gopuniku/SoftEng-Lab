@@ -44,6 +44,7 @@ public class TorpedoStore {
     double r = this.rand.nextDouble();
 
     
+
     if (r >= FAILURE_RATE) {
       // successful firing
       this.torpedoCount -= numberOfTorpedos;
