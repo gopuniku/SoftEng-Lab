@@ -42,7 +42,7 @@ public class TorpedoStore {
 
     // simulate random overheating of the launcher bay which prevents firing
     double r = this.rand.nextDouble();
-
+    // megjegzzes
     
 
     if (r >= FAILURE_RATE) {
