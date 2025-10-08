@@ -43,6 +43,7 @@ public class TorpedoStore {
     // simulate random overheating of the launcher bay which prevents firing
     double r = this.rand.nextDouble();
 
+    
     if (r >= FAILURE_RATE) {
       // successful firing
       this.torpedoCount -= numberOfTorpedos;
